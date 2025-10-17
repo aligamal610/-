@@ -1,0 +1,89 @@
+{
+  "users": [
+    {
+      "id": "2",
+      "firstName": "ali",
+      "lastName": "ssss",
+      "email": "ali.doe@example.com",
+      "role": "Admin"
+    },
+    {
+      "id": "1cd9",
+      "firstName": "amir",
+      "lastName": "ahmed",
+      "email": "amir.ahmed@gmail.com",
+      "role": "admin"
+    },
+    {
+      "firstName": "youssef",
+      "lastName": "aaaaa",
+      "email": "aaaa.mohamed@gmail.com",
+      "role": "supervisor",
+      "id": "0ed4"
+    },
+    {
+      "firstName": "sssqqq",
+      "lastName": "hhhhh",
+      "email": "ali.ahmed@gmail.com",
+      "role": "user",
+      "id": "3d36"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Laptop",
+      "price": 1200,
+      "category": "Electronics"
+    },
+    {
+      "id": "9f03",
+      "name": "iphone",
+      "price": 55500,
+      "category": "Electronices"
+    },
+    {
+      "id": "fe6c",
+      "name": "ascscas",
+      "price": 325255,
+      "category": "Electronices"
+    },
+    {
+      "name": "aassasassss",
+      "price": 344444,
+      "category": "aaaaaa",
+      "id": "77d1"
+    }
+  ],
+  "orders": [
+    {
+      "id": "1",
+      "userId": 1,
+      "productIds": [
+        1,
+        2
+      ],
+      "totalPrice": 2000,
+      "status": "Completed"
+    },
+    {
+      "id": "2",
+      "userId": 2,
+      "productIds": [
+        2
+      ],
+      "totalPrice": 800,
+      "status": "Pending"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "Electronics"
+    },
+    {
+      "id": "2",
+      "name": "Clothing"
+    }
+  ]
+}

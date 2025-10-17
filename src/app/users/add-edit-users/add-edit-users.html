@@ -1,0 +1,34 @@
+<h2 mat-dialog-title>{{ data ? 'Edit User' : 'Add User' }}</h2>
+
+<div mat-dialog-content>
+  <form #userForm="ngForm" (ngSubmit)="SaveUserData()">
+    <mat-form-field appearance="outline" class="w-100">
+      <mat-label>First Name</mat-label>
+      <input matInput name="firstName" [(ngModel)]="userObject.firstName" required />
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="w-100">
+      <mat-label>Last Name</mat-label>
+      <input matInput name="lastName" [(ngModel)]="userObject.lastName" required />
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="w-100">
+      <mat-label>Email</mat-label>
+      <input matInput name="email" [(ngModel)]="userObject.email" required email />
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="w-100">
+      <mat-label>Role</mat-label>
+      <mat-select name="role" [(ngModel)]="userObject.role" required>
+        <mat-option value="admin">admin</mat-option>
+        <mat-option value="supervisor">supervisor</mat-option>
+        <mat-option value="user">user</mat-option>
+      </mat-select>
+    </mat-form-field>
+  </form>
+</div>
+
+<div mat-dialog-actions align="end">
+  <button mat-button mat-dialog-close>Cancel</button>
+  <button mat-flat-button color="primary" (click)="SaveUserData()">Save</button>
+</div>
